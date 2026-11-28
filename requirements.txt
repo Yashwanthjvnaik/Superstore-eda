@@ -1,0 +1,6 @@
+pandas
+numpy
+matplotlib
+jupyter
+reportlab   # only needed for make_pdf.py
+pillow      # only needed for make_pdf.py
